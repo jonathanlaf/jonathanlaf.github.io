@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05T17:19:15+00:00",
-  "since": "2026-11-05T17:19:15+00:00",
+  "updated": "2026-12-06T17:17:17+00:00",
+  "since": "2026-11-06T17:17:17+00:00",
   "repositories": {
     "keyaura": {
       "commits30days": 0,
       "commitsAllTime": 52,
-      "downloads": 12,
+      "downloads": 13,
       "releases": 9,
       "branch": "main"
     },
